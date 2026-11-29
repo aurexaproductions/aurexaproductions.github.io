@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AUREXA PRODUCTIONS | Wedding Photography & Cinematic Films in Noida & Muzaffarpur</title>
+<meta name="description" content="AUREXA PRODUCTIONS: cinematic, candid and timeless wedding photography and films. Based in Noida, Uttar Pradesh and Muzaffarpur, Bihar. 150+ weddings.">
+<meta property="og:title" content="AUREXA PRODUCTIONS">
+<meta property="og:description" content="Cinematic, Candid & Timeless.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Photographer","name":"AUREXA PRODUCTIONS","email":"aurexaproductions@gmail.com","areaServed":["Noida","Muzaffarpur"],"description":"Wedding photography and cinematic filmmaking"}</script>
+<style>
+:root{--ink:#0b0a09;--ink2:#15130f;--ivory:#f4efe6;--white:#fff;--gold:#c9a96a;--gold2:#e2cb97;--mute:#a79f92;--line:rgba(201,169,106,.28);color-scheme:dark;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--ink);color:var(--ivory);font:300 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08}
+h2{font-size:clamp(2.2rem,5vw,3.8rem);margin-bottom:1rem}
+h3{font-size:1.6rem;font-weight:400}
+p{max-width:62ch}
+section{padding:clamp(72px,11vw,150px) 6vw}
+.wrap{max-width:1180px;margin:0 auto}
+.gold{color:var(--gold)}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--gold2);padding:.95em 2.2em;font:400 .9rem var(--sans);letter-spacing:.14em;background:transparent;cursor:pointer;transition:background .35s,color .35s}
+.btn:hover{background:var(--gold);color:var(--ink)}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.solid:hover{background:var(--gold2)}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top,0px)) 6vw 16px;transition:background .4s}
+nav.solid{background:rgba(11,10,9,.92);backdrop-filter:blur(10px)}
+.logo{font:400 1.25rem var(--serif);letter-spacing:.34em}
+.links{display:flex;gap:2rem;font-size:.85rem;letter-spacing:.1em}
+.links a{color:var(--ivory);opacity:.82;transition:opacity .3s,color .3s}.links a:hover{opacity:1;color:var(--gold2)}
+.burger{display:none;background:none;border:0;color:var(--ivory);font:400 .9rem var(--sans);letter-spacing:.14em;cursor:pointer}
+@media(max-width:900px){.burger{display:block}
+.links{position:fixed;inset:0;background:var(--ink);flex-direction:column;justify-content:center;align-items:center;gap:1.6rem;font-size:1.5rem;font-family:var(--serif);transform:translateY(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.links.open{transform:none}.links a{opacity:1}
+.burger{position:relative;z-index:60}}
+/* hero */
+#home{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding-bottom:12vh;overflow:hidden;background:radial-gradient(120% 80% at 70% 20%,#3a2f1c 0%,#14110c 55%,#0b0a09 100%)}
+#home video,#home .heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+#home::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,9,.35),rgba(11,10,9,.15) 40%,var(--ink))}
+#home .wrap{position:relative;z-index:2;width:100%}
+#home h1{font-size:clamp(3rem,10.5vw,9rem);letter-spacing:.02em;font-weight:300}
+#home h1 span{display:block;font-style:italic;color:var(--gold2);padding-left:.6em}
+.tag{margin:1.6rem 0 2.4rem;font-size:1.05rem;letter-spacing:.12em;color:var(--ivory)}
+.hero-in>*{opacity:0;transform:translateY(24px);animation:rise 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.hero-in>*:nth-child(2){animation-delay:.25s}.hero-in>*:nth-child(3){animation-delay:.5s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.hero-in>*{opacity:1;transform:none}}
+/* about */
+#about{background:var(--ivory);color:var(--ink)}
+#about .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center}
+#about p{color:#3a352c;margin-bottom:1.1rem}
+.stat{font:300 clamp(5rem,14vw,11rem)/.9 var(--serif);color:var(--gold);}
+.stat small{display:block;font:400 1rem var(--sans);color:var(--ink);letter-spacing:.06em;margin-top:.8rem}
+@media(max-width:800px){#about .wrap{grid-template-columns:1fr}}
+/* services */
+.svc{list-style:none;margin-top:3rem;border-top:1px solid var(--line)}
+.svc li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto;gap:2rem;align-items:center;padding:1.5rem 0;border-bottom:1px solid var(--line);transition:padding .4s,background .4s}
+.svc li:hover{padding-left:1.2rem;background:linear-gradient(90deg,rgba(201,169,106,.08),transparent)}
+.svc h3{font-size:clamp(1.4rem,2.6vw,2rem)}
+.svc p{color:var(--mute);font-size:.98rem}
+.svc a{color:var(--gold2);font-size:.85rem;letter-spacing:.1em;border-bottom:1px solid var(--line)}
+@media(max-width:760px){.svc li{grid-template-columns:1fr;gap:.5rem}}
+/* portfolio */
+#portfolio{background:var(--ink2)}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:2rem 0}
+.filters button{background:none;border:1px solid var(--line);color:var(--mute);padding:.5em 1.3em;font:400 .85rem var(--sans);cursor:pointer;transition:.3s}
+.filters button.on,.filters button:hover{border-color:var(--gold);color:var(--gold2)}
+.grid{columns:3 260px;column-gap:14px}
+.tile{position:relative;break-inside:avoid;margin-bottom:14px;overflow:hidden;cursor:pointer;border:0;display:block;width:100%;background:linear-gradient(160deg,#4a3a20,#1a150d);}
+.tile img{display:block;width:100%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile.ph{min-height:260px}.tile.ph.tall{min-height:380px}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:2.5rem 1rem .9rem;background:linear-gradient(transparent,rgba(0,0,0,.75));font:italic 400 1.15rem var(--serif);text-align:left;color:var(--ivory)}
+.note{margin-top:1.5rem;font-size:.88rem;color:var(--mute)}
+#lb{position:fixed;inset:0;z-index:80;background:rgba(5,4,3,.96);display:none;align-items:center;justify-content:center;padding:6vw}
+#lb.on{display:flex}#lb img,#lb video,#lb .lbph{max-height:84vh;max-width:100%}
+.lbph{width:min(720px,100%);height:60vh;background:linear-gradient(160deg,#4a3a20,#1a150d);display:flex;align-items:flex-end;padding:1.5rem;font:italic 1.6rem var(--serif)}
+#lb button{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:5vw;background:none;border:1px solid var(--line);color:var(--ivory);padding:.5em 1.2em;cursor:pointer;font:400 .85rem var(--sans)}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;margin-top:3rem;border:1px solid var(--line)}
+.pk article{padding:2.4rem 2rem;border-right:1px solid var(--line);display:flex;flex-direction:column}
+.pk article:last-child{border-right:0}
+.pk article.feat{background:linear-gradient(180deg,rgba(201,169,106,.12),transparent)}
+.pk ul{list-style:none;margin:1.4rem 0 2rem;flex:1}
+.pk li{padding:.5rem 0;border-bottom:1px solid rgba(201,169,106,.15);font-size:.98rem}
+.pk .pr{color:var(--gold2);font:italic 400 1.15rem var(--serif);margin-top:.4rem}
+@media(max-width:700px){.pk article{border-right:0;border-bottom:1px solid var(--line)}}
+/* testimonials */
+#words{background:var(--ivory);color:var(--ink)}
+#words .rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:3rem;margin-top:3rem}
+blockquote{font:italic 300 1.55rem/1.35 var(--serif);color:#2b261e}
+blockquote footer{font:400 .85rem var(--sans);font-style:normal;color:#7a6f5c;margin-top:1rem;letter-spacing:.05em}
+/* booking + contact */
+.two{display:grid;grid-template-columns:1fr 1.1fr;gap:6vw}
+@media(max-width:850px){.two{grid-template-columns:1fr}}
+.steps{margin-top:1.6rem;list-style:none}
+.steps li{padding:1rem 0;border-top:1px solid var(--line);color:var(--ivory)}
+.steps b{display:block;font:400 1.35rem var(--serif);color:var(--gold2)}
+form{display:grid;gap:1.1rem}
+label{display:grid;gap:.35rem;font-size:.85rem;color:var(--mute);letter-spacing:.04em}
+input,select,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ivory);font:300 1rem var(--sans);padding:.65rem 0;border-radius:0}
+select option{background:var(--ink);color:var(--ivory)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+@media(max-width:520px){.r2{grid-template-columns:1fr}}
+.ok{color:var(--gold2);min-height:1.4em;font-size:.95rem}
+#contact{background:var(--ink2)}
+.ct a.row{display:block;padding:1rem 0;border-top:1px solid var(--line);transition:color .3s}
+.ct a.row:hover{color:var(--gold2)}
+.ct small{display:block;color:var(--mute);font-size:.8rem;letter-spacing:.06em}
+footer.f{padding:2.5rem 6vw calc(2.5rem + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);text-align:center;color:var(--mute);font-size:.85rem}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--gold);color:var(--ink);padding:.85em 1.4em;font:500 .85rem var(--sans);letter-spacing:.08em;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#home" class="logo" aria-label="AUREXA PRODUCTIONS home">AUREXA</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="links">Menu</button>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#packages">Packages</a><a href="#words">Testimonials</a><a href="#booking">Booking</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header id="home">
+  <div class="heroimg" id="heroMedia"></div>
+  <div class="wrap hero-in">
+    <h1>AUREXA<span>Productions</span></h1>
+    <p class="tag">Cinematic, Candid &amp; Timeless.</p>
+    <div><a class="btn solid" href="#booking">Book now</a>&nbsp;&nbsp;<a class="btn" href="#portfolio">View our work</a></div>
+  </div>
+</header>
+
+<section id="about"><div class="wrap">
+  <div>
+    <h2>We film the feeling, not just the day.</h2>
+    <p>AUREXA PRODUCTIONS is a team of wedding photographers and filmmakers working from Noida, Uttar Pradesh and Muzaffarpur, Bihar. We stay close, stay quiet and catch the glances, the rituals and the laughter that families want to keep.</p>
+    <p>From the first haldi to the last vidaai, every wedding is shot in a cinematic style and delivered with care.</p>
+  </div>
+  <div class="stat">150+<small>weddings photographed and filmed</small></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2>Our services</h2>
+  <p>Tell us your occasion. We will shape the coverage around your family and your budget.</p>
+  <ul class="svc" id="svcList"></ul>
+</div></section>
+
+<section id="portfolio"><div class="wrap">
+  <h2>Portfolio</h2>
+  <p>A look at weddings, films, pre-wedding shoots and events.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filter portfolio"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note" id="phNote">Placeholder tiles are showing. Add your own photos and videos in the PORTFOLIO list at the top of the script.</p>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <h2>Wedding packages</h2>
+  <p>Every wedding is different, so every package is customised. Pick a starting point and we will send a quote that fits.</p>
+  <div class="pk" id="pk"></div>
+</div></section>
+
+<section id="words"><div class="wrap">
+  <h2>Kind words</h2>
+  <p>Sample text only. Replace each one with a real message from a client, with their permission.</p>
+  <div class="rv" id="rv"></div>
+</div></section>
+
+<section id="booking"><div class="wrap two">
+  <div>
+    <h2>Book your dates</h2>
+    <p>Share your date and venue and we will confirm availability, usually within a day.</p>
+    <ol class="steps">
+      <li><b>Send an enquiry</b>Use the form or WhatsApp us your date, city and events.</li>
+      <li><b>Get a custom quote</b>We discuss coverage, team size and deliverables.</li>
+      <li><b>Pay the advance to lock your date</b>Your date is reserved once the advance is received. The amount and the payment schedule are shared in your written quote.</li>
+      <li><b>Balance as agreed</b>The remaining payment follows the schedule in your quote.</li>
+    </ol>
+  </div>
+  <form id="bookForm" novalidate>
+    <div class="r2"><label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Phone / WhatsApp<input name="phone" type="tel" required autocomplete="tel"></label></div>
+    <div class="r2"><label>Event date<input name="date" type="date" required></label>
+    <label>City / venue<input name="city" required></label></div>
+    <label>Service<select name="service" id="svcSel"></select></label>
+    <label>Package<select name="package" id="pkSel"></select></label>
+    <label>Anything else we should know<textarea name="msg" rows="3"></textarea></label>
+    <button class="btn solid" type="submit">Send booking enquiry</button>
+    <p class="ok" id="bookOk" role="status"></p>
+  </form>
+</div></section>
+
+<section id="contact"><div class="wrap two">
+  <div class="ct">
+    <h2>Let’s talk</h2>
+    <p>Call, message or write. We reply fast.</p>
+    <div style="margin-top:1.6rem">
+      <a class="row" id="cWa" target="_blank" rel="noopener"><small>WhatsApp</small>Chat with us</a>
+      <a class="row" id="cTel"><small>Phone</small><span id="cTelTxt">Call us</span></a>
+      <a class="row" href="mailto:aurexaproductions@gmail.com"><small>Email</small>aurexaproductions@gmail.com</a>
+      <a class="row" href="https://instagram.com/aurexaproductions" target="_blank" rel="noopener"><small>Instagram</small>@aurexaproductions</a>
+      <a class="row" href="https://www.google.com/maps/search/?api=1&query=Noida%2C+Uttar+Pradesh" target="_blank" rel="noopener"><small>Location</small>Noida, Uttar Pradesh &amp; Muzaffarpur, Bihar</a>
+    </div>
+  </div>
+  <form id="contactForm" novalidate>
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Email or phone<input name="contact" required></label>
+    <label>Message<textarea name="msg" rows="5" required></textarea></label>
+    <button class="btn solid" type="submit">Send message</button>
+    <p class="ok" id="contactOk" role="status"></p>
+  </form>
+</div></section>
+
+<footer class="f">© <span id="yr"></span> AUREXA PRODUCTIONS. Cinematic, Candid &amp; Timeless.</footer>
+<a class="wa" id="waFloat" target="_blank" rel="noopener">WhatsApp us</a>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Portfolio viewer"><button id="lbX">Close</button><div id="lbBody"></div></div>
+
+<script>
+/* ============ EDIT HERE ============ */
+const CONFIG = {
+  whatsapp: "",              // your number with country code, digits only, e.g. "919XXXXXXXXX"
+  phoneDisplay: "",          // e.g. "+91 9XXXXXXXXX"
+  email: "aurexaproductions@gmail.com",
+  heroVideo: "",             // link to an .mp4 (short, under 10 MB) for the hero background
+  heroImage: ""              // optional poster image link
+};
+const SERVICES = [
+  ["Cinematic Wedding Films","A story-driven film of your day, with music and highlights."],
+  ["Wedding Photography","Complete coverage of every ritual and every guest."],
+  ["Candid Photography","Unposed moments, caught as they happen."],
+  ["Traditional Photography","Classic family portraits and group photos."],
+  ["Traditional Videography","Full-length coverage of ceremonies, start to finish."],
+  ["Pre-Wedding Photography & Films","A relaxed shoot to tell your story before the wedding."],
+  ["Drone Photography & Videography","Aerial views of venues, baraats and celebrations."],
+  ["Birthday & Event Photography","Birthdays, anniversaries, parties and gatherings."],
+  ["Engagement & Reception","Ring ceremonies and receptions, covered with care."],
+  ["Newborn & Baby Photography","Gentle, safe sessions for the first days and months."],
+  ["All Special Events","Tell us what you are celebrating and we will be there."]
+];
+/* type: photo | film | prewedding | event. src = image link. video = video link (for films). */
+const PORTFOLIO = [
+  {type:"photo",title:"Wedding gallery",src:"",tall:true},
+  {type:"film",title:"Wedding film",src:"",video:""},
+  {type:"prewedding",title:"Pre-wedding shoot",src:""},
+  {type:"photo",title:"Candid moments",src:"",tall:true},
+  {type:"event",title:"Engagement",src:""},
+  {type:"film",title:"Highlight reel",src:"",video:"",tall:true},
+  {type:"prewedding",title:"Pre-wedding story",src:""},
+  {type:"event",title:"Reception",src:""},
+  {type:"photo",title:"Traditional portraits",src:""}
+];
+const PACKAGES = [
+  {name:"Essential",line:"Photography for intimate ceremonies",items:["Traditional or candid photography","Edited photo gallery","Online delivery"]},
+  {name:"Signature",line:"Photography and film together",feat:true,items:["Candid and traditional photography","Cinematic highlight film","Pre-wedding session option","Photo album option"]},
+  {name:"Grand",line:"Multi-day, multi-event coverage",items:["Photo and film teams","Drone coverage option","Full-length traditional video","Extended highlight film"]}
+];
+const REVIEWS = [
+  ["Sample review: add a real client message here.","Client name, city"],
+  ["Sample review: add a real client message here.","Client name, city"],
+  ["Sample review: add a real client message here.","Client name, city"]
+];
+/* ============ END EDIT ============ */
+
+const $=s=>document.querySelector(s), esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const waLink=text=>CONFIG.whatsapp?"https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(text):"mailto:"+CONFIG.email+"?subject="+encodeURIComponent("Enquiry for AUREXA PRODUCTIONS")+"&body="+encodeURIComponent(text);
+
+/* nav */
+const nav=$("#nav"),links=$("#links"),burger=$("#burger");
+addEventListener("scroll",()=>nav.classList.toggle("solid",scrollY>40),{passive:true});
+burger.onclick=()=>{const o=links.classList.toggle("open");burger.setAttribute("aria-expanded",o);burger.textContent=o?"Close":"Menu"};
+links.querySelectorAll("a").forEach(a=>a.onclick=()=>{links.classList.remove("open");burger.textContent="Menu";burger.setAttribute("aria-expanded",false)});
+$("#yr").textContent=new Date().getFullYear();
+
+/* hero media */
+if(CONFIG.heroVideo){const v=document.createElement("video");v.src=CONFIG.heroVideo;v.muted=v.loop=v.playsInline=v.autoplay=true;v.setAttribute("muted","");if(CONFIG.heroImage)v.poster=CONFIG.heroImage;$("#heroMedia").replaceWith(v)}
+else if(CONFIG.heroImage){$("#heroMedia").style.background="url('"+CONFIG.heroImage+"') center/cover"}
+
+/* services */
+$("#svcList").innerHTML=SERVICES.map((s,i)=>`<li><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p><a href="#booking" data-svc="${i}">Enquire</a></li>`).join("");
+$("#svcSel").innerHTML=SERVICES.map(s=>`<option>${esc(s[0])}</option>`).join("");
+document.querySelectorAll("[data-svc]").forEach(a=>a.addEventListener("click",()=>{$("#svcSel").selectedIndex=+a.dataset.svc}));
+
+/* portfolio */
+const LABELS={all:"All",photo:"Photography",film:"Films",prewedding:"Pre-wedding",event:"Events"};
+$("#filters").innerHTML=Object.entries(LABELS).map(([k,v],i)=>`<button data-f="${k}" class="${i?"":"on"}">${v}</button>`).join("");
+function drawGrid(f){
+  $("#grid").innerHTML=PORTFOLIO.map((p,i)=>({p,i})).filter(o=>f==="all"||o.p.type===f).map(({p,i})=>
+    `<button class="tile ${p.src?"":"ph"} ${p.tall?"tall":""}" data-i="${i}" aria-label="Open ${esc(p.title)}">${p.src?`<img src="${esc(p.src)}" alt="${esc(p.title)}" loading="lazy">`:""}<span>${esc(p.title)}${p.type==="film"?" (film)":""}</span></button>`).join("");
+}
+drawGrid("all");
+if(PORTFOLIO.some(p=>p.src))$("#phNote").style.display="none";
+$("#filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll("#filters button").forEach(x=>x.classList.toggle("on",x===b));drawGrid(b.dataset.f)};
+$("#grid").onclick=e=>{const t=e.target.closest(".tile");if(!t)return;const p=PORTFOLIO[+t.dataset.i];
+  $("#lbBody").innerHTML=p.video?`<video src="${esc(p.video)}" controls autoplay playsinline></video>`:p.src?`<img src="${esc(p.src)}" alt="${esc(p.title)}">`:`<div class="lbph">${esc(p.title)}</div>`;
+  $("#lb").classList.add("on");$("#lbX").focus()};
+const closeLb=()=>{$("#lb").classList.remove("on");$("#lbBody").innerHTML=""};
+$("#lbX").onclick=closeLb;$("#lb").onclick=e=>{if(e.target.id==="lb")closeLb()};addEventListener("keydown",e=>{if(e.key==="Escape")closeLb()});
+
+/* packages */
+$("#pk").innerHTML=PACKAGES.map((p,i)=>`<article class="${p.feat?"feat":""}"><h3>${esc(p.name)}</h3><p class="pr">${esc(p.line)}</p><ul>${p.items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><a class="btn" href="#booking" data-pk="${i}">Request a quote</a></article>`).join("");
+$("#pkSel").innerHTML="<option>Custom, not sure yet</option>"+PACKAGES.map(p=>`<option>${esc(p.name)}</option>`).join("");
+document.querySelectorAll("[data-pk]").forEach(a=>a.addEventListener("click",()=>{$("#pkSel").selectedIndex=+a.dataset.pk+1}));
+
+/* testimonials */
+$("#rv").innerHTML=REVIEWS.map(r=>`<blockquote>${esc(r[0])}<footer>${esc(r[1])}</footer></blockquote>`).join("");
+
+/* contact links */
+const hello=waLink("Hello AUREXA PRODUCTIONS, I would like to enquire about your wedding services.");
+$("#cWa").href=hello;$("#waFloat").href=hello;
+if(CONFIG.phoneDisplay){$("#cTel").href="tel:"+CONFIG.phoneDisplay.replace(/[^+\d]/g,"");$("#cTelTxt").textContent=CONFIG.phoneDisplay}
+else{$("#cTel").href="mailto:"+CONFIG.email;$("#cTelTxt").textContent="Phone number coming soon. Email us for now."}
+
+/* forms */
+function handle(form,okEl,build){
+  form.addEventListener("submit",e=>{e.preventDefault();
+    const bad=[...form.querySelectorAll("[required]")].find(f=>!f.value.trim());
+    if(bad){okEl.textContent="Please fill in: "+bad.closest("label").firstChild.textContent.trim();bad.focus();return}
+    const d=Object.fromEntries(new FormData(form));
+    window.open(waLink(build(d)),"_blank","noopener");
+    okEl.textContent=CONFIG.whatsapp?"Opening WhatsApp with your details. Press send there to finish.":"Opening your email app with your details. Press send to finish.";
+  });
+}
+handle($("#bookForm"),$("#bookOk"),d=>`Booking enquiry\nName: ${d.name}\nPhone: ${d.phone}\nDate: ${d.date}\nCity/venue: ${d.city}\nService: ${d.service}\nPackage: ${d.package}\nNotes: ${d.msg||"-"}`);
+handle($("#contactForm"),$("#contactOk"),d=>`Message from ${d.name} (${d.contact}):\n${d.msg}`);
+</script>
+</body>
+</html>
